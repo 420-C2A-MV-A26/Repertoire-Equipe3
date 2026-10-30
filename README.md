@@ -22,7 +22,7 @@
 
 ## 🚀 À propos du projet
 
-Expliquez ici l'objectif de votre projet, le problème qu'il résout et ce qui vous a motivé à le créer.
+Notre projet consiste à créer une boutique en ligne de maillots de bain tendance pour femmes de 18 à 35 ans. Il répond au besoin des femmes qui souhaitent se sentir belles, confiantes et mises en valeur tout en restant à la mode. Motivé par le désir d’offrir des modèles modernes et adaptés aux différentes silhouettes, ce projet vise à attirer des visiteurs vers notre site Web, à développer une communauté fidèle et à augmenter les ventes en proposant des produits qui correspondent à notre clientèle.
 
 ---
 
