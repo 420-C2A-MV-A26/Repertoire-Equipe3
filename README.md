@@ -54,7 +54,7 @@ https://www.figma.com/design/7tvykG5crUN9zsW4F8wQJe/SOL%C3%89A-SWIM?node-id=0-1&
 
 ## 💡 Utilisation
 
-1. Ouvrez votre navigateur à l'adresse : C:\Users\6337322\OneDrive - Cégep Marie-Victorin\Création de contenu\projet final\Repertoire-Equipe3\index.html 
+1. Ouvrez votre navigateur à l'adresse : file:///C:/Users/6337322/OneDrive%20-%20C%C3%A9gep%20Marie-Victorin/Cr%C3%A9ation%20de%20contenu/projet%20final/Repertoire-Equipe3/index.html 
 2. Page d’accueil est la page de présentation, première option sur la barre de menu dans le site web. Cliquez dessus afin de voir une présentation de la marque Soléa Swim, les nouveautés et un aperçu de la collection.
 3. Page Bikini, cliquez dessus pour explorer les différents modèles de maillots de bain tendance adaptés aux différentes silhouettes, ainsi que leurs noms, tailles et prix.
 4. Page À propos de nous, cliquez dessus pour vous informer au sujet de la marque Soléa Swim, de sa mission et de ses valeurs.
