@@ -1,7 +1,7 @@
 # Repertoire-Equipe3
 
 # Equipe2
-> Brève description de votre projet en une ou deux phrases (ex: Une application web de gestion de tâches collaborative construite avec React et Node.js).
+Un site web pour la marque Soléa Swim, spécialisée dans les maillots de bain tendance adaptés aux différentes silhouettes féminines (18 à 35 ans). Il a été conçu à partir d’une maquette Figma et développé à l’aide de VS Code.
 
 ![Aperçu du projet](./images/screenshot.png)
 
