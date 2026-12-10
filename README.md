@@ -39,6 +39,8 @@ On a utilisé Figma ,VScode et GitHub.
 ## ⚙️ Figma
 Pour le design, on voulait un site moderne, simple et épuré pour bien mettre en valeur nos maillots de bain. Pour les couleurs, on a choisi du blanc, du rose pâle et du rose framboise pour que ça soit vraiment féminin, doux et attirant, surtout avec le rose framboise sur les boutons qui ressort bien. Pour la font, on a choisi une écriture moderne et facile à lire afin de garder un style minimaliste sur notre site web.
 
+https://www.figma.com/design/7tvykG5crUN9zsW4F8wQJe/SOL%C3%89A-SWIM?node-id=0-1&t=4VftGlkz83zPypez-1 
+
 -Couleur Header : F8D5E0
 
 -Couleur de fond : FFFFFF
