@@ -27,12 +27,12 @@ Notre projet consiste à créer une boutique en ligne de maillots de bain tendan
 ---
 
 ## ✨ Fonctionnalités
-
+Sur le site, on peut voir les différentes collections de maillots de bain tendance. On peut aussi voir les noms et les tailles de chaque modèle, découvrir la marque et il y a un endroit pour contacter l’équipe si vous avez des questions ou besoin d’informations.
 
 ---
 
 ## 🛠️ Technologies utilisées
-
+On a utilisé Figma ,VScode et GitHub.
 
 ---
 
