@@ -37,9 +37,13 @@ Notre projet consiste à créer une boutique en ligne de maillots de bain tendan
 ---
 
 ## ⚙️ Figma
-Design
-Couleurs
-Font
+Pour le design, on voulait un site moderne, simple et épuré pour bien mettre en valeur nos maillots de bain. Pour les couleurs, on a choisi du blanc, du rose pâle et du rose framboise pour que ça soit vraiment féminin, doux et attirant, surtout avec le rose framboise sur les boutons qui ressort bien. Pour la font, on a choisi une écriture moderne et facile à lire afin de garder un style minimaliste sur notre site web.
+
+-Couleur Header : F8D5E0
+
+-Couleur de fond : FFFFFF
+
+-Couleur contrastante : A32E57
 
 
 ## 📦 IA
@@ -54,7 +58,7 @@ Font
 ---
 
 ## 🤝 Contributeurs
-
+Fait par Tatiana Garcia et Rose Desrocher
 
 
 ---
