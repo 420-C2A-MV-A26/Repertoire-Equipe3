@@ -52,8 +52,12 @@ Pour le design, on voulait un site moderne, simple et épuré pour bien mettre e
 
 ## 💡 Utilisation
 
-1. Ouvrez votre navigateur à l'adresse : 
-2. Connectez-vous avec les identifiants de test ou créez un nouveau compte.
+1. Ouvrez votre navigateur à l'adresse : C:\Users\6337322\OneDrive - Cégep Marie-Victorin\Création de contenu\projet final\Repertoire-Equipe3\index.html
+2. Page d’accueil est la page de présentation, première option sur la barre de menu dans le site web. Cliquez dessus afin de voir une présentation de la marque Soléa Swim, les nouveautés et un aperçu de la collection.
+3. Page Bikini, cliquez dessus pour explorer les différents modèles de maillots de bain tendance adaptés aux différentes silhouettes, ainsi que leurs noms, tailles et prix.
+4. Page À propos de nous, cliquez dessus pour vous informer au sujet de la marque Soléa Swim, de sa mission et de ses valeurs.
+5. Page Contact, cliquez dessus pour trouver nos coordonnées, poser vos questions ou nous envoyer un message directement via le formulaire.
+
 
 ---
 
