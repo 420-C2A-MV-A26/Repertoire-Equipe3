@@ -49,6 +49,110 @@ https://www.figma.com/design/7tvykG5crUN9zsW4F8wQJe/SOL%C3%89A-SWIM?node-id=0-1&
 
 
 ## 📦 IA
+Création des pages du site SOLÉA SWIM
+
+Je veux que tu crées les trois pages restantes de mon site Web pour ma marque de maillots de bain appelée SOLÉA SWIM : Bikini, À propos et Contact.
+
+Ma page d'accueil est déjà terminée. Je veux que tu conserves exactement la même identité visuelle que celle-ci. Ne modifie pas ma page d'accueil.
+
+1. Présentation de la marque
+
+SOLÉA SWIM est une boutique en ligne de maillots de bain tendance destinée aux femmes âgées de 18 à 35 ans.
+
+Notre marque est inspirée par le soleil, les vacances, la féminité et la liberté de l'été. Nous proposons des modèles modernes, confortables et flatteurs pour différentes silhouettes.
+
+Notre objectif est de permettre à chaque femme de se sentir belle, confiante et bien dans sa peau.
+
+2. Identité visuelle
+
+Respecte le style de ma page d'accueil actuelle :
+
+Couleurs principales : rose pâle, blanc et rose foncé.
+
+Style féminin, estival, minimaliste et moderne.
+
+Présentation épurée et professionnelle.
+
+Typographies élégantes et faciles à lire.
+
+Grandes photos de qualité qui mettent les bikinis en valeur.
+
+Conserver la bannière actuelle avec le logo SOLÉA SWIM et les onglets Accueil, Bikini, À propos et Contact.
+
+3. PAGE BIKINI
+
+Créer une véritable page de magasinage en ligne.
+
+Je veux :
+
+Une grille de produits avec environ 6 à 8 maillots de bain.
+
+De grandes photos de bikinis portés par des mannequins.
+
+Des photos de référence provenant de la marque HOAKA.
+
+Des noms de modèles, des prix et les tailles disponibles.
+
+Des catégories : hauts de bikini, bas de bikini et ensembles.
+
+Des boutons « Voir le produit » et « Ajouter au panier ».
+
+Une présentation organisée et facile à parcourir.
+
+Utilise les photos HOAKA que j'ai importées comme références visuelles. Je veux des photos qui ressemblent à celles d'une vraie marque de maillots de bain, avec des décors de plage, de piscine et des ambiances estivales.
+
+Ne crée pas de photos génériques qui ne montrent pas clairement les bikinis.
+
+4. PAGE À PROPOS
+
+Créer une page élégante qui présente l'histoire, les valeurs et la mission de SOLÉA SWIM.
+
+Utilise exactement ce texte :
+
+À propos de SOLÉA SWIM
+
+SOLÉA SWIM est née d'une envie simple : créer des maillots de bain qui permettent à chaque femme de se sentir belle, confiante et bien dans sa peau.
+
+Inspirée par le soleil, les vacances et la liberté de l'été, notre marque propose des maillots de bain modernes et tendance, pensés pour mettre en valeur différentes silhouettes.
+
+Chez SOLÉA SWIM, nous croyons que chaque femme mérite de trouver un maillot dans lequel elle se sent bien. C'est pourquoi nous privilégions des modèles féminins, confortables et faciles à agencer.
+
+Notre mission est de faire de chaque journée à la plage ou à la piscine un moment où l'on se sent belle et pleinement soi-même.
+
+SOLÉA SWIM — Feel good. Look good. Be you.
+
+Pour la présentation :
+
+Ajouter une grande photo estivale de femmes portant des bikinis.
+
+Ajouter des photos d'ambiance inspirées de HOAKA.
+
+Mettre en valeur les valeurs de confiance en soi, féminité, confort et inclusivité.
+
+Organiser le texte avec de beaux espaces et une mise en page esthétique.
+
+5. PAGE CONTACT
+
+Créer une page de contact simple, jolie et professionnelle.
+
+Ajouter :
+
+Un titre : « Contactez-nous ».
+
+Un petit texte invitant les clientes à nous écrire.
+
+Un formulaire avec les champs prénom, nom, adresse courriel, sujet et message.
+
+Un bouton « Envoyer ».
+
+Une section pour le service à la clientèle.
+
+Des icônes et liens vers Instagram et TikTok.
+
+Texte à utiliser :
+
+« Une question concernant nos maillots de bain? Besoin d'aide pour choisir un modèle ou une taille? Notre équipe est là pour vous aider! Écrivez-nous et nous vous répondrons avec plaisir. »
+
 
 
 
